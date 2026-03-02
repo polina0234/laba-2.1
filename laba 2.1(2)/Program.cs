@@ -22,7 +22,7 @@ class Program
         int threshold = 20;
         Console.WriteLine($"Порогове значення ключа: {threshold}");
 
-        // Фільтруємо словник
+        // фільтруємо словник
         Dictionary<int, string> filteredDict = new Dictionary<int, string>();
         foreach (var kvp in originalDict)
             if (kvp.Key >= threshold)
@@ -32,7 +32,7 @@ class Program
         foreach (var kvp in filteredDict)
             Console.WriteLine($"  [{kvp.Key}] = \"{kvp.Value}\"");
 
-        // Зберігаємо у JSON 
+        // зберігаємо у JSON 
         string jsonFilePath = "filtered_dictionary.json";
         JsonSerializerOptions options = new JsonSerializerOptions
         {
